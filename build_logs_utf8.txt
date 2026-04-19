@@ -1,0 +1,71 @@
+﻿node.exe : ΓÜá Warning: Next.js inferred your workspace 
+root, but it may not be correct.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Users\nidra\AppData\Roaming\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ΓÜá Warnin 
+   g: Ne...not be correct.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ We detected multiple lockfiles and selected the 
+directory of C:\Users\nidra\pnpm-lock.yaml as the root 
+directory.
+ To silence this warning, set `turbopack.root` in your 
+Next.js config, or consider removing one of the 
+lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/
+next-config-js/turbopack#root-directory for more 
+information.
+ Detected additional lockfiles: 
+   * C:\Users\nidra\OneDrive\Documents\SMART 
+CITY\pnpm-lock.yaml
+
+Γû▓ Next.js 16.2.0 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./OneDrive/Documents/SMART 
+CITY/components/Sidebar.tsx:10:105
+Expected ',', got 'ident'
+  [90m 8 |[0m ...[33midebarProps[0m) {
+  [90m 9 |[0m ...
+[31m[1m>[0m [90m10 |[0m ...[32m-2 2H5a2 2 0 0 
+1-2-2z"[0m><[35m/path><polyline points="9 22 9 12 15 
+12 15 22"></polyline[0m> },
+  [90m   |[0m                                         
+   [31m[1m^^^^^^[0m
+  [90m11 |[0m ...[32m9-6-9-13a9 9 0 0 1 18 
+0z"[0m><[35m/path><circle cx="12" cy="10" 
+r="3"></circle[0m> </> },
+  [90m12 |[0m ...[32m9 2 2 2 2-.9 
+2-2-.9-2-2-2z"[0m><[35m/path><path d="M17 18c-1.1 0-2 
+.9-2 2s.9 2 2 2 2-.9 2-2-.9...[0m
+  [90m13 |[0m ...[32m 9M3 9h6m6-7a10 10 0 0 1 9.95 
+9M21 9h6M12 22a10 10 0 1 1 0-20"[0m></path> },
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Documents/SMART 
+CITY/components/Sidebar.tsx [Client Component Browser]
+    ./OneDrive/Documents/SMART CITY/app/page.tsx 
+[Client Component Browser]
+    ./OneDrive/Documents/SMART CITY/app/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Documents/SMART 
+CITY/components/Sidebar.tsx [Client Component SSR]
+    ./OneDrive/Documents/SMART CITY/app/page.tsx 
+[Client Component SSR]
+    ./OneDrive/Documents/SMART CITY/app/page.tsx 
+[Server Component]
+
+
+    at <unknown> (./OneDrive/Documents/SMART 
+CITY/components/Sidebar.tsx:10:105)
